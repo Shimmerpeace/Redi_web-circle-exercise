@@ -1,0 +1,48 @@
+/* WishlistView.module.css */
+
+.restaurantWrapper {
+    max-width: 900px;
+    margin: 2rem auto 0 auto;
+    padding: 1.5rem;
+    background: #f7fafc;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px #e0e7ef33;
+  }
+  
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: flex-start;
+  }
+  
+  .backLink {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    text-decoration: none;
+    color: #248bee;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    transition: background 0.2s;
+  }
+  
+  .backLink:hover {
+    background: #e5f3ff;
+  }
+  
+  h1 {
+    margin-bottom: 1rem;
+    color: #222;
+    font-size: 2.2rem;
+    letter-spacing: 0.02em;
+  }
+  
+  /* Optional: style for empty wishlist message */
+  .menu p {
+    font-size: 1.3rem;
+    color: #667799;
+    margin-top: 2rem;
+    width: 100%;
+  }
+  
