@@ -128,7 +128,7 @@ const RestaurantView = () => {
               />
             ))
           ) : (
-            <p>No dishes found :(</p>
+            <p>No dishes found.</p>
           )}
         </div>
       </div>

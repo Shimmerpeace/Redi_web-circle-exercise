@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback } from "react";
 import MenuItem from "../components/MenuItem/MenuItem.jsx";
 import styles from "./WishlistView.module.css";
 import NavBar from "../components/NavBar/NavBar.jsx";
+import Button from "../components/Button/Button.jsx";
 import { Link } from "react-router-dom";
 
 const WISHLIST_STORAGE_KEY = "redi_restaurant_wishlist";
@@ -24,7 +25,9 @@ const WishlistView = () => {
     <>
       <NavBar>
         <h1>Your Wishlist</h1>
-        <Link to="/" className={styles.backLink}>← Back to Restaurant</Link>
+        <Link to="/" className={styles.backLink}>
+          <Button>return Home</Button>
+        </Link>
       </NavBar>
 
       <div className={styles.restaurantWrapper}>
@@ -40,7 +43,7 @@ const WishlistView = () => {
               />
             ))
           ) : (
-            <p>Your wishlist is empty.</p>
+            <p>Your wishlist is empty. Make a wish!</p>
           )}
         </div>
       </div>

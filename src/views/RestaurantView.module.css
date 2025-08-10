@@ -13,3 +13,24 @@
   gap: 20px; /* Space between each menu item/card */
   justify-content: center; /* Center the cards in the menu container */
 }
+
+.wishlistLink {
+  margin-left: auto; /* push to the right if inside a flex container */
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: #fff;
+  background-color: #b2b1c7; /* pinkish "wishlist" color */
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transition: background-color 0.25s, transform 0.15s;
+}
+
+.wishlistLink:hover {
+  background-color: #c0a7af; /* darker on hover */
+  transform: translateY(-1px);
+}
+
+.wishlistLink:active {
+  transform: translateY(1px);
+}
